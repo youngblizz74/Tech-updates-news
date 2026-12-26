@@ -1,0 +1,6 @@
+{
+  "name": "JOSETECH SPORT TIPS",
+  "description": "Responsive, mobile-first sports information dashboard with Kiswahili and English support, live/sample match schedules, team directory, and 3D jersey preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
